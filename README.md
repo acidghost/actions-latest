@@ -127,7 +127,7 @@ dorny/paths-filter@v4
 golangci/golangci-lint-action@v9
 goreleaser/goreleaser-action@v7
 jdx/mise-action@v5
-ruby/setup-ruby@v1.345.0
+ruby/setup-ruby@v1.346.0
 taiki-e/install-action@v2
 ```
 <!-- VERSIONS_END -->
@@ -182,7 +182,7 @@ dorny/paths-filter@ceb8a2b8f2d89434be7ff52d3de7ec3738c5cc9d # v4.0.3
 golangci/golangci-lint-action@ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a # v9.3.0
 goreleaser/goreleaser-action@a4f02ab5355a589de60d917a659ce617ed19b3de # v7.3.0
 jdx/mise-action@3277a0f272901982804abc53abd93520db809be4 # v5.4.0
-ruby/setup-ruby@145243922b4465b78e04dd66294782c7de45901f # v1.345.0
+ruby/setup-ruby@13841a643d859a0b8166ebb0211afbf488121be4 # v1.346.0
 taiki-e/install-action@073e1fd0bc889c9aee68dbaaa927cde1b5653a83 # v2.90.11
 ```
 <!-- VERSIONS_SHA_END -->
