@@ -183,7 +183,7 @@ golangci/golangci-lint-action@ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a # v9.3.0
 goreleaser/goreleaser-action@a4f02ab5355a589de60d917a659ce617ed19b3de # v7.3.0
 jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
 ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1.349.0
-taiki-e/install-action@6b1983e84476c97f6b18dcdbcd440e2c7b9cb579 # v2.91.0
+taiki-e/install-action@062d82859d20a0f57c83c675991076a8024f2d02 # v2.91.1
 ```
 <!-- VERSIONS_SHA_END -->
 
