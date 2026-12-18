@@ -241,7 +241,7 @@ aws-actions/aws-continuum-run-pentest@1752c1469cb54edda9933d414490d04cd0cd2d10 #
 aws-actions/aws-devicefarm-browser-testing@08307129ceef7ad2999ce39e54fa9334df61bfb1 # v3
 aws-actions/aws-devicefarm-mobile-device-testing@278f9a53d48c7e754fc773db02d1fb7e261f1cff # v3
 aws-actions/aws-elasticbeanstalk-deploy@7d3bb912b1d197f7a38fab228a48f547045144bb # v1.1.4
-aws-actions/aws-lambda-deploy@d496277188b89f0be02d7a2216fc912c0427702a # v1.1.2
+aws-actions/aws-lambda-deploy@7e433b7373c0aa43cf2ca1bd32b3f670e60c5759 # v1.2.0
 aws-actions/aws-secretsmanager-get-secrets@bead814eeb03652a37ff9666716466c9148f14c5 # v4.0.1
 aws-actions/closed-issue-message@10aaf6366131b673a7c8b7742f8b3849f1d44f18 # v2
 aws-actions/cloudformation-aws-iam-policy-validator@aa5ca59693ba89d200db1d2b3af4b60989627bdc # v1.0.4
