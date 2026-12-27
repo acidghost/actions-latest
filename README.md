@@ -127,7 +127,7 @@ dorny/paths-filter@v4
 golangci/golangci-lint-action@v9
 goreleaser/goreleaser-action@v7
 jdx/mise-action@v5
-ruby/setup-ruby@v1.351.0
+ruby/setup-ruby@v1.353.0
 taiki-e/install-action@v2
 ```
 <!-- VERSIONS_END -->
@@ -181,9 +181,9 @@ docker/setup-qemu-action@99012661954931238ded8c8b007157a8430204e1 # v4.4.0
 dorny/paths-filter@ceb8a2b8f2d89434be7ff52d3de7ec3738c5cc9d # v4.0.3
 golangci/golangci-lint-action@7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6 # v10.0.0
 goreleaser/goreleaser-action@a4f02ab5355a589de60d917a659ce617ed19b3de # v7.3.0
-jdx/mise-action@c722c743dbd892aaee8cd40b27c07c71f159aa28 # v5.7.0
-ruby/setup-ruby@c04864c8440636611d91260c6d4f607989d5d39e # v1.351.0
-taiki-e/install-action@22bcfa50df7492e061fabef284e558f934ac863e # v2.91.9
+jdx/mise-action@a5ec3d509d64a7ab52a24d42140b1d69468bb72d # v5.7.1
+ruby/setup-ruby@34b365e1e32b15356c6b9ac5c747c8bcfc9ffd5b # v1.353.0
+taiki-e/install-action@fa9a24974447b01f323a039fb99616ba813a2037 # v2.91.10
 ```
 <!-- VERSIONS_SHA_END -->
 
