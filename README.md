@@ -124,7 +124,7 @@ docker/metadata-action@v6
 docker/setup-buildx-action@v4
 docker/setup-qemu-action@v4
 dorny/paths-filter@v4
-golangci/golangci-lint-action@v9
+golangci/golangci-lint-action@v10
 goreleaser/goreleaser-action@v7
 jdx/mise-action@v5
 ruby/setup-ruby@v1.353.0
@@ -183,7 +183,7 @@ golangci/golangci-lint-action@7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6 # v10.0.0
 goreleaser/goreleaser-action@a4f02ab5355a589de60d917a659ce617ed19b3de # v7.3.0
 jdx/mise-action@a5ec3d509d64a7ab52a24d42140b1d69468bb72d # v5.7.1
 ruby/setup-ruby@34b365e1e32b15356c6b9ac5c747c8bcfc9ffd5b # v1.353.0
-taiki-e/install-action@fa9a24974447b01f323a039fb99616ba813a2037 # v2.91.10
+taiki-e/install-action@b36b4e6350e00acc48a8ae693c5e5a637a0b4786 # v2.91.11
 ```
 <!-- VERSIONS_SHA_END -->
 
