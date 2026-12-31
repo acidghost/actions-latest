@@ -183,7 +183,7 @@ golangci/golangci-lint-action@7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6 # v10.0.0
 goreleaser/goreleaser-action@a4f02ab5355a589de60d917a659ce617ed19b3de # v7.3.0
 jdx/mise-action@52c224d3fd1306f28093070a2459b5ad26d3fcf7 # v5.8.0
 ruby/setup-ruby@34b365e1e32b15356c6b9ac5c747c8bcfc9ffd5b # v1.353.0
-taiki-e/install-action@fe39cc19c8f6b1bc171c48a13a5da942d7cdecbd # v2.91.13
+taiki-e/install-action@2e53f2042a857e0917426871cbe3f2a9280eba17 # v2.91.14
 ```
 <!-- VERSIONS_SHA_END -->
 
@@ -235,7 +235,7 @@ aws-actions/amazon-ecs-deploy-task-definition@9063232df05ea8445e5f7a43715a5e9b8a
 aws-actions/amazon-ecs-render-task-definition@312c0ac6c469114106a46ec75c89d84f232c0ddc # v1.9.2
 aws-actions/amazon-eks-fargate@fa91b1ce6e342eb17a1d57df976506d02f074640 # v0.1.1
 aws-actions/application-observability-for-aws@99fb9e1c6a397e010417499acbb8eb80711b9f56 # v1.3.0
-aws-actions/aws-cloudformation-github-deploy@1d685da2b68ca2573123a1dbdf23755b7d6fc9a4 # v2.5.0
+aws-actions/aws-cloudformation-github-deploy@9e73bd1fa0b5a22d185534aac5f416596a461e81 # v2.5.1
 aws-actions/aws-codebuild-run-build@7e46c3fa1c1f217e26a73712796b1f78938b534b # v1.0.19
 aws-actions/aws-continuum-run-pentest@1752c1469cb54edda9933d414490d04cd0cd2d10 # v1.0.0
 aws-actions/aws-devicefarm-browser-testing@08307129ceef7ad2999ce39e54fa9334df61bfb1 # v3
